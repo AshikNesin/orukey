@@ -28,7 +28,7 @@ Pending work for OruKey. Check items off (or delete them) as they ship.
 - [ ] **Footer link**: click "Built by Nesin Technologies LLP" in the real app once to confirm
       it opens https://nesin.io/orukey/ (only checked in screenshots so far).
 - [x] **Icon**: a key with its Caps Lock light on (`assets/icon.svg`, `make icon` for the app's).
-- [ ] **Release 1.0.1**: ships the app icon and the settings window height fix.
+- [x] **Release 1.0.1**: ships the app icon and the settings window height fix.
 
 ## Housekeeping
 
