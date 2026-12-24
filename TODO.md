@@ -4,19 +4,19 @@ Pending work for OruKey. Check items off (or delete them) as they ship.
 
 ## Distribution
 
-- [ ] **Developer ID certificate**: create a *Developer ID Application* certificate for team
+- [x] **Developer ID certificate**: create a *Developer ID Application* certificate for team
       `G6F5XSRP34` (Xcode → Settings → Accounts → Manage Certificates → **+**). Account Holder only.
-- [ ] **Notary credentials**: store them in the keychain with an app-specific password:
+- [x] **Notary credentials**: store them in the keychain with an app-specific password:
       `xcrun notarytool store-credentials orukey --apple-id <apple-id> --team-id G6F5XSRP34`
 - [x] **`make release`**: signs with Developer ID, notarizes, staples and zips (`scripts/release.sh`).
-- [ ] **Notarize v1.0.0**: run `make release`; confirm Gatekeeper accepts the stapled app on a
+- [x] **Notarize v1.0.0**: run `make release`; confirm Gatekeeper accepts the stapled app on a
       second Mac (or a fresh user account).
-- [ ] **GitHub Release**: publish `v1.0.0` with `build/release/OruKey-1.0.0.zip` attached.
-- [ ] **Homebrew tap**: create the public repo `AshikNesin/homebrew-tap` with `Casks/orukey.rb`
+- [x] **GitHub Release**: publish `v1.0.0` with `build/release/OruKey-1.0.0.zip` attached.
+- [x] **Homebrew tap**: create the public repo `AshikNesin/homebrew-tap` with `Casks/orukey.rb`
       (version, sha256, release URL, `app "OruKey.app"`, `depends_on macos: ">= :ventura"`,
       `uninstall` that boots out `io.nesin.OruKey.engine`, and `zap` for its preferences).
       Run `brew audit --cask --new orukey` and test `brew install --cask ashiknesin/tap/orukey`.
-- [ ] **Install docs**: put the brew command first in the README and on https://nesin.io/orukey/,
+- [ ] **Install docs**: put the brew command first in the README (done) and on https://nesin.io/orukey/,
       and keep "build from source" as the alternative.
 - [ ] **Release automation (later)**: a GitHub Action that builds, notarizes and releases on a
       version tag and bumps the cask. Needs the certificate and notary credentials as repo secrets.

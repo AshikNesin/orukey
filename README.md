@@ -20,7 +20,20 @@ It's a minimal alternative to [Hyperkey](https://hyperkey.app/).
 
 ## Install
 
-Requires macOS 13+ and the Xcode Command Line Tools (`xcode-select --install`).
+Requires macOS 13+.
+
+### Homebrew (recommended)
+
+```sh
+brew install --cask ashiknesin/tap/orukey
+open /Applications/OruKey.app
+```
+
+Or download the notarized `OruKey-1.0.0.zip` from [GitHub Releases](https://github.com/AshikNesin/orukey/releases/latest), unzip it, and move `OruKey.app` into `/Applications`.
+
+### Build from source
+
+Requires the Xcode Command Line Tools (`xcode-select --install`):
 
 ```sh
 git clone https://github.com/AshikNesin/orukey.git
