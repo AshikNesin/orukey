@@ -25,7 +25,7 @@ Requires macOS 13+.
 ### Homebrew (recommended)
 
 ```sh
-brew install --cask ashiknesin/tap/orukey
+brew install --cask AshikNesin/tap/orukey
 open /Applications/OruKey.app
 ```
 

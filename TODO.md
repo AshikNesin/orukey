@@ -15,7 +15,7 @@ Pending work for OruKey. Check items off (or delete them) as they ship.
 - [x] **Homebrew tap**: create the public repo `AshikNesin/homebrew-tap` with `Casks/orukey.rb`
       (version, sha256, release URL, `app "OruKey.app"`, `depends_on macos: ">= :ventura"`,
       `uninstall` that boots out `io.nesin.OruKey.engine`, and `zap` for its preferences).
-      Run `brew audit --cask --new orukey` and test `brew install --cask ashiknesin/tap/orukey`.
+      Run `brew audit --cask --new orukey` and test `brew install --cask AshikNesin/tap/orukey`.
 - [ ] **Install docs**: put the brew command first in the README (done) and on https://nesin.io/orukey/,
       and keep "build from source" as the alternative.
 - [ ] **Release automation (later)**: a GitHub Action that builds, notarizes and releases on a
