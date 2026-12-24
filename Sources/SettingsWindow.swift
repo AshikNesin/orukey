@@ -134,7 +134,14 @@ final class SettingsWindow: NSObject, NSApplicationDelegate {
 
     private func show(_ text: String, button: (String, () -> Void)?) {
         statusLabel.stringValue = text
-        actionButton.isHidden = button == nil
+        if actionButton.isHidden != (button == nil) {
+            actionButton.isHidden = button == nil
+            // The button comes and goes, so fit the window to what is showing, top edge fixed.
+            let top = window.frame.maxY
+            let content = window.contentView!
+            window.setContentSize(NSSize(width: content.frame.width, height: content.fittingSize.height))
+            window.setFrameTopLeftPoint(NSPoint(x: window.frame.minX, y: top))
+        }
         actionButton.title = button?.0 ?? ""
         buttonAction = button?.1
     }

@@ -17,6 +17,7 @@ make run        # build and open the settings window
 make install    # install to /Applications and restart the engine on the new build
 make test       # run the unit tests
 make release    # Developer ID sign, notarize and zip (see below)
+make icon       # redraw Resources/AppIcon.icns after changing scripts/make-icon.swift
 make clean
 ```
 

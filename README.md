@@ -45,7 +45,7 @@ doesn't stop the Hyper key.
 ## Why OruKey
 
 - **2–3 MB of memory.** The background part loads no UI code.
-- **About 200 KB**, for Apple Silicon and Intel, with no dependencies.
+- **Under 1 MB**, for Apple Silicon and Intel, with no dependencies.
 - **No Caps Lock side effects:** no toggle, no light, no delay.
 - **Recovers by itself.** macOS restarts it if it crashes, and Caps Lock goes back to normal
   whenever OruKey is off or loses its permission.
